@@ -4,7 +4,7 @@ const products = [
   {id:1,name:'The Sculpted Blazer',category:'Women',type:'Outerwear',price:4890,tag:'BESTSELLER',image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85'},
   {id:2,name:'Everyday Form Shirt',category:'Men',type:'Shirts',price:2290,tag:'NEW ARRIVAL',image:'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85'},
   {id:3,name:'The Weekend Knit',category:'Women',type:'Knitwear',price:3190,tag:'',image:'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85'},
-  {id:4,name:'Relaxed Tailored Trouser',category:'Men',type:'Trousers',price:3590,tag:'',image:'https://images.unsplash.com/photo-151服?auto=format&fit=crop&w=900&q=85'},
+  {id:4,name:'Relaxed Tailored Trouser',category:'Men',type:'Trousers',price:3590,tag:'',image:'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85'},
   {id:5,name:'Soft Structure Dress',category:'Women',type:'Dresses',price:4290,tag:'EDITOR’S PICK',image:'https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=85'},
   {id:6,name:'Essential Overshirt',category:'Men',type:'Outerwear',price:3890,tag:'',image:'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85'},
   {id:7,name:'Minimal Leather Tote',category:'Accessories',type:'Accessories',price:2790,tag:'',image:'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85'},
