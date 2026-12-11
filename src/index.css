@@ -118,3 +118,15 @@ footer .logo{color:#fff0dc}
 .cart-total button,.cart-empty button{background:#4b1e2b;color:#fff1dc}
 .toast{background:#4b1e2b;color:#fff1dc}
 @media(max-width:800px){.hero{min-height:590px}.hero>img{object-position:58% center}.nav{background:#fbf6ed}.nav a{color:#4b1e2b}}
+
+/* Tamil runway hero and expanded collection */
+.hero-runway{background:#26151a}
+.runway-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:brightness(.72) saturate(.9)}
+.hero-runway .hero-shade{z-index:1}
+.hero-runway .hero-copy,.hero-runway .hero-index,.hero-runway .hero-caption{z-index:2}
+.hero-runway .hero-copy{max-width:680px}
+.hero-runway .hero h1{line-height:.98}
+.filters{flex-wrap:wrap;row-gap:10px}
+.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:800px){.runway-video{object-position:57% center}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.filters{gap:9px}.filters button{font-size:10px;padding:9px 13px}.runway-video{object-position:58% center}}
