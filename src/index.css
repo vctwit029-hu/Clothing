@@ -70,3 +70,51 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 @media(max-width:800px){.header{backdrop-filter:blur(16px)}.hero{min-height:570px}.hero h1{font-size:clamp(58px,12vw,90px)}.intro{padding:90px 18px}.product-grid .product:nth-child(n){transition-delay:0s}.campaign-copy{background:#e9e5dc}}
 @media(max-width:480px){.hero h1{letter-spacing:-2px}.intro{padding:82px 18px}.reveal{transform:translateY(22px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Indian ethnic boutique art direction */
+:root{--ink:#30221d;--paper:#fbf6ed;--muted:#89786a;--accent:#a77a36;--scroll-progress:0%}
+body{background:#fbf6ed;color:#30221d}
+.announcement{background:#4b1e2b;color:#f8ead5;letter-spacing:1.35px}
+.header{background:rgba(251,246,237,.95);border-bottom:1px solid rgba(87,48,36,.12)}
+.logo{font-family:Georgia,serif;letter-spacing:3px;color:#4b1e2b}
+.logo span{color:#b58a42}
+.nav a{color:#553b31;letter-spacing:1.3px}
+.hero{min-height:680px;background:#4b1e2b}
+.hero>img{object-fit:cover;object-position:center 35%;filter:brightness(.72) saturate(.88)}
+.hero-shade{background:linear-gradient(90deg,rgba(39,15,22,.78),rgba(39,15,22,.34) 55%,rgba(39,15,22,.05))}
+.hero-copy .eyebrow{color:#e5c68c}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-2px}
+.hero h1 em,.intro h2 em,.section-head h2 em,.campaign h2 em,.newsletter h2 em{color:#b68b4b;font-family:Georgia,serif;font-weight:400}
+.light-link{border-bottom-color:#e8d3ae;color:#fff2db}
+.intro{background:#f5ecdd}
+.intro .eyebrow,.eyebrow{color:#9a713c;letter-spacing:2.1px}
+.intro h2,.section-head h2,.campaign h2,.newsletter h2{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.shop-section{background:#fbf6ed}
+.filters button{border:1px solid rgba(90,55,40,.22);border-radius:30px;padding:10px 19px;color:#6b5143}
+.filters button.active{background:#4b1e2b;color:#fff4e2;border-color:#4b1e2b}
+.product-image{background:#eee2d0}
+.product-tag{background:#4b1e2b;color:#fff1dc}
+.wish{color:#4b1e2b}
+.quick-add{background:#4b1e2b;color:#fff3df}
+.product-info h3{font-family:Georgia,serif;font-weight:500}
+.product-info strong{color:#754a29}
+.campaign-copy{background:#eee2cf}
+.campaign h2{color:#4b1e2b}
+.dark-link{color:#4b1e2b;border-bottom-color:#9a713c}
+.values{background:#f1e7d8}
+.values>div{border-color:rgba(90,55,40,.18)}
+.values span{color:#a77a36}
+.values h3{font-family:Georgia,serif;color:#4b1e2b;font-weight:500}
+.newsletter{background:#f8f0e4}
+.newsletter form{border-color:#9b8268}
+.newsletter form button{color:#4b1e2b}
+footer{background:#3e1b25;color:#f8ead5}
+footer .logo{color:#fff0dc}
+.footer-links a{color:#f2dfc4}
+.footer-bottom{border-color:rgba(255,239,220,.2)}
+.scroll-progress{background:#bd9654}
+.cart-drawer{background:#fbf6ed;color:#30221d}
+.drawer-head h2,.cart-detail h3{font-family:Georgia,serif}
+.cart-total button,.cart-empty button{background:#4b1e2b;color:#fff1dc}
+.toast{background:#4b1e2b;color:#fff1dc}
+@media(max-width:800px){.hero{min-height:590px}.hero>img{object-position:58% center}.nav{background:#fbf6ed}.nav a{color:#4b1e2b}}
