@@ -174,3 +174,29 @@ img{background-color:#eee4d7}
 @media(max-width:800px){.hero-runway{height:76vh;min-height:580px}.hero-runway .hero-copy{left:7%;right:7%}.hero-runway .hero h1{font-size:clamp(54px,10vw,82px)}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 14px}.product-info{flex-direction:row}.quick-add{opacity:1}.campaign-image{min-height:420px}.filters{gap:8px}.filters button{padding:10px 15px}}
 @media(max-width:480px){.hero-runway{height:78svh;min-height:550px}.runway-video{object-position:57% center}.hero-runway .hero h1{font-size:clamp(48px,12vw,68px);letter-spacing:-1.5px}.hero-runway .hero-copy>p:not(.eyebrow){font-size:12px}.hero-index,.hero-caption{bottom:18px;font-size:7px}.intro{padding:82px 18px}.shop-section{padding:55px 5% 76px}.section-head{display:block}.section-head h2{font-size:35px}.text-link{display:inline-block;margin-top:18px}.filters{margin:25px 0;gap:7px}.filters button{font-size:9px;padding:9px 12px}.product-grid{gap:27px 10px}.product-image{aspect-ratio:3/4}.product-info{display:block;padding-top:10px}.product-info h3{font-size:11px}.product-info p{font-size:9px}.product-info strong{display:block;margin-top:7px}.product-tag{font-size:7px;top:8px;left:8px;padding:6px 7px}.wish{width:29px;height:29px;right:7px;top:7px}.quick-add{font-size:8px;padding:10px}.campaign-image{min-height:360px}.values{grid-template-columns:1fr;padding:55px 8%;gap:25px}.newsletter{padding:75px 18px}.footer-top{display:grid;grid-template-columns:1fr;gap:20px}.footer-top>p{order:0}.footer-links{gap:15px}.footer-bottom{font-size:6px}}
 @media(prefers-reduced-motion:reduce){.product-image>img,.product,.filters button{transition:none!important}}
+
+
+/* Reliability and Core Web Vitals corrections */
+.hero-runway{position:relative;isolation:isolate}
+.runway-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;z-index:0;filter:brightness(.68) saturate(.88)}
+.runway-video{z-index:0}
+.runway-video.video-failed{display:none}
+.hero-runway .hero-shade{z-index:1}
+.hero-runway .hero-copy,.hero-runway .hero-index,.hero-runway .hero-caption{position:relative;z-index:2}
+.result-count{margin:0 0 18px;color:#89786a;font-size:11px;letter-spacing:.5px}
+.product-image img{display:block;width:100%;height:100%;object-fit:cover}
+.product-image{min-width:0}
+.filters button,.header-actions button,.menu-trigger,.wish,.quick-add,.qty button{min-height:44px}
+.header-actions button{min-width:44px}
+.menu-trigger{min-width:44px}
+.product-image .wish{min-width:44px;min-height:44px}
+.product-image .quick-add{min-height:44px}
+@media(max-width:800px){
+ .runway-poster,.runway-video{object-position:57% center}
+ .product-image .quick-add{opacity:1}
+ .filters button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ .runway-video{display:none}
+ .runway-poster{display:block}
+}
