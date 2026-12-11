@@ -10,7 +10,7 @@
 .catalogue-placeholder small,.campaign-placeholder small{font:8px/1.8 'DM Sans',sans-serif;letter-spacing:1.8px;color:#886e5d}
 .product-image .product-tag{z-index:1}
 .product>.wish{position:absolute;z-index:2;top:10px;right:10px}
-.product>.quick-add{position:absolute;z-index:2;left:0;right:0;bottom:0;width:100%;opacity:0;transform:none}
+.product>.quick-add{position:absolute;z-index:2;left:0;right:0;bottom:54px;width:100%;opacity:0;transform:none}
 .product:hover>.quick-add,.product:focus-within>.quick-add{opacity:1}
 .campaign-placeholder{min-height:570px;background:radial-gradient(ellipse at 50% 40%,#f8efdf 0%,#e6d2b7 70%,#d7bea0 100%)}
 .mini-placeholder{width:86px;height:112px;min-height:112px;flex:0 0 86px}
